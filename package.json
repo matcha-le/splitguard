@@ -1,0 +1,17 @@
+{
+  "name": "splitguard-stellar",
+  "version": "0.1.0",
+  "description": "Policy-guarded payment splitter for AI agents on Stellar testnet",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.3.0"
+  },
+  "type": "module"
+}
